@@ -95,7 +95,7 @@ On any page you open in Chrome, including pages you’re signed in to. Chrome do
 
 ### Does it need an account or an API key?
 
-No API key. You sign in once with Google, and your name and email stay in your browser. Nothing is sent to a server; the prompt goes to your clipboard.
+No account and no API key. Nothing is sent to a server; the prompt goes to your clipboard.
 
 ### Can I save the prompt as a DESIGN.md or Cursor rule?
 
@@ -121,7 +121,7 @@ Huescribe describes design. It never copies a site’s text, photos, logos or co
 
 ### Privacy
 
-Everything runs in your browser. Sign in once with Google; your name and email stay on your device, and nothing is sent to a server. This website sets no cookies. Details: privacy policy.
+Everything runs in your browser, with no account or sign-in, and nothing is sent to a server. This website sets no cookies. Details: privacy policy.
 
 ### Terms and warranty
 
